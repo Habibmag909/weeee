@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontak Dusun Wekas — alamat, telepon, email, dan formulir pesan">
+  <title>Kontak — Dusun Wekas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">🌾</span>
+        <span>Dusun Wekas</span>
+      </a>
+      <button class="nav__toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="administrasi.html">Administrasi</a></li>
+        <li><a href="pemerintahan.html">Pemerintahan</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="potensi.html">Potensi</a></li>
+        <li><a href="sarpras.html">Sarpras</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Kontak</p>
+      <h1>Hubungi Kami</h1>
+      <p>Informasi kontak resmi Dusun Wekas dan Pemerintah Desa Kaponan.</p>
+    </div>
+  </section>
+
+  <main class="page-content">
+    <div class="container">
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Alamat</h3>
+          <address>
+            Pemerintah Desa Kaponan<br>
+            Jl. Magelang–Kopeng Km 22, Desa Kaponan,<br>
+            Kecamatan Pakis, Kabupaten Magelang,<br>
+            Jawa Tengah 56193
+          </address>
+          <p class="mt-md"><strong>Email:</strong> <a href="mailto:kaponan2006@gmail.com">kaponan2006@gmail.com</a></p>
+          <p class="mt-sm"><strong>Telepon / WhatsApp:</strong> <a href="tel:08585809022170">08585809022170</a></p>
+        </div>
+        <div class="card">
+          <h3>Kirim Pesan</h3>
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">🌾</span>
+        <div>
+          <strong>Dusun Wekas</strong>
+          <p>Desa Kaponan, Kec. Pakis, Kab. Magelang, Jawa Tengah</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Dusun Wekas. Website profil resmi dusun.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

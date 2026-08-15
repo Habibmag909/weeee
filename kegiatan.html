@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kalender kegiatan Dusun Wekas — jadwal rutin dan acara adat">
+  <title>Kalender Kegiatan — Dusun Wekas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">🌾</span>
+        <span>Dusun Wekas</span>
+      </a>
+      <button class="nav__toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="administrasi.html">Administrasi</a></li>
+        <li><a href="pemerintahan.html">Pemerintahan</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="potensi.html">Potensi</a></li>
+        <li><a href="sarpras.html">Sarpras</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Kalender Kegiatan</p>
+      <h1>Kalender Kegiatan Dusun</h1>
+      <p>Jadwal kegiatan rutin dan acara masyarakat Dusun Wekas.</p>
+    </div>
+  </section>
+
+  <main class="page-content">
+    <div class="container">
+      <div class="card">
+        <table class="activity-table">
+          <thead>
+            <tr>
+              <th>Nama Kegiatan</th>
+              <th>Hari Pelaksanaan</th>
+              <th>Frekuensi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gotong Royong</td>
+              <td>Kamis Legi</td>
+              <td>35 hari / selapan</td>
+            </tr>
+            <tr>
+              <td>Posyandu</td>
+              <td>Tanggal 14 / bulan</td>
+              <td>Per bulan 1×</td>
+            </tr>
+            <tr>
+              <td>Yasinan</td>
+              <td>Malam Jum'at</td>
+              <td>1 minggu 1×</td>
+            </tr>
+            <tr>
+              <td>Pengajian</td>
+              <td>Malam Jum'at</td>
+              <td>35 hari / selapan</td>
+            </tr>
+            <tr>
+              <td>Arisan</td>
+              <td>1× / minggu</td>
+              <td>Mingguan</td>
+            </tr>
+            <tr>
+              <td>Merti Dusun (Saparan &amp; Sadranan)</td>
+              <td>—</td>
+              <td>1× setahun</td>
+            </tr>
+            <tr>
+              <td>HUT RI</td>
+              <td>17 Agustus</td>
+              <td>1× setahun</td>
+            </tr>
+            <tr>
+              <td>Kegiatan Karang Taruna (Selapanan &amp; Pertemuan)</td>
+              <td>—</td>
+              <td>Berkala</td>
+            </tr>
+            <tr>
+              <td>Kerja Bakti (Jelang Hari Raya, Hari Besar, Merti Dusun)</td>
+              <td>—</td>
+              <td>Sesuai kalender</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="calendar-grid mt-lg">
+        <div class="calendar-item"><span class="calendar-item__day">Selapan</span><h4>Gotong Royong</h4><p>Kamis Legi, setiap 35 hari.</p></div>
+        <div class="calendar-item"><span class="calendar-item__day">Bulanan</span><h4>Posyandu</h4><p>Tanggal 14 setiap bulan.</p></div>
+        <div class="calendar-item"><span class="calendar-item__day">Mingguan</span><h4>Yasinan</h4><p>Malam Jum'at, setiap minggu.</p></div>
+        <div class="calendar-item"><span class="calendar-item__day">Selapan</span><h4>Pengajian</h4><p>Malam Jum'at, setiap 35 hari.</p></div>
+        <div class="calendar-item"><span class="calendar-item__day">Tahunan</span><h4>Merti Dusun</h4><p>Saparan dan Sadranan, sekali setahun.</p></div>
+        <div class="calendar-item"><span class="calendar-item__day">Tahunan</span><h4>HUT RI</h4><p>Perayaan kemerdekaan Republik Indonesia.</p></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">🌾</span>
+        <div>
+          <strong>Dusun Wekas</strong>
+          <p>Desa Kaponan, Kec. Pakis, Kab. Magelang, Jawa Tengah</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Dusun Wekas. Website profil resmi dusun.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

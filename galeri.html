@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeri foto Dusun Wekas — pemandangan, kegiatan, wisata, dan UMKM">
+  <title>Galeri — Dusun Wekas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-icon">🌾</span>
+        <span>Dusun Wekas</span>
+      </a>
+      <button class="nav__toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="administrasi.html">Administrasi</a></li>
+        <li><a href="pemerintahan.html">Pemerintahan</a></li>
+        <li><a href="penduduk.html">Penduduk</a></li>
+        <li><a href="potensi.html">Potensi</a></li>
+        <li><a href="sarpras.html">Sarpras</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Galeri</p>
+      <h1>Galeri Dusun Wekas</h1>
+      <p>Keindahan dan aktivitas masyarakat Dusun Wekas dalam gambar.</p>
+    </div>
+  </section>
+
+  <main class="page-content">
+    <div class="container">
+      <div class="gallery-tabs">
+        <button class="gallery-tab active" data-filter="all">Semua</button>
+        <button class="gallery-tab" data-filter="udara">Foto Udara</button>
+        <button class="gallery-tab" data-filter="pemandangan">Pemandangan</button>
+        <button class="gallery-tab" data-filter="kegiatan">Kegiatan</button>
+        <button class="gallery-tab" data-filter="wisata">Wisata</button>
+        <button class="gallery-tab" data-filter="umkm">UMKM</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="udara"><span>Foto Udara Dusun</span></div>
+        <div class="gallery-item" data-category="pemandangan"><span>Pemandangan Lereng Merbabu</span></div>
+        <div class="gallery-item" data-category="kegiatan"><span>Kegiatan Masyarakat</span></div>
+        <div class="gallery-item" data-category="kegiatan"><span>Tempat Penting</span></div>
+        <div class="gallery-item" data-category="wisata"><span>Merbabu Via Wekas</span></div>
+        <div class="gallery-item" data-category="umkm"><span>UMKM Lokal</span></div>
+      </div>
+      <p class="text-center mt-lg placeholder-text">Tambahkan foto asli dusun ke folder <code>images/</code> untuk mengganti placeholder.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">🌾</span>
+        <div>
+          <strong>Dusun Wekas</strong>
+          <p>Desa Kaponan, Kec. Pakis, Kab. Magelang, Jawa Tengah</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Dusun Wekas. Website profil resmi dusun.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
